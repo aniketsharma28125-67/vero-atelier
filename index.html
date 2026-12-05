@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vero Atelier — Carry the Attitude</title>
+  <meta name="description" content="Vero Atelier. Hand-finished keychains, pendants, chrome earphones and metal wallets. Little objects for your main character era.">
+  <meta name="theme-color" content="#070708">
+  <meta property="og:title" content="Vero Atelier — Carry the Attitude">
+  <meta property="og:description" content="Hand-finished keychains, pendants, chrome earphones and metal wallets. Limited drop 001.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%23f4f7fb'/%3E%3Cstop offset='.45' stop-color='%238a94a3'/%3E%3Cstop offset='1' stop-color='%23d8ff3e'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%230b0b0d'/%3E%3Cpath d='M18 20l14 28 14-28' stroke='url(%23g)' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <noscript><style>.reveal{opacity:1 !important;transform:none !important}</style></noscript>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#shop">Skip to shop</a>
+
+  <div class="noise" aria-hidden="true"></div>
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <span class="cursor__glow"></span>
+    <span class="cursor__dot"></span>
+  </div>
+  <div class="scroll-progress" aria-hidden="true"><i id="scrollBar"></i></div>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="#top">
+      <span class="brand__mark" aria-hidden="true"><i></i></span>
+      <span class="brand__type">VERO<span>ATELIER</span></span>
+    </a>
+
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#shop">Shop</a>
+      <a href="#atelier">Atelier</a>
+      <a href="#archive">The Feed</a>
+      <a href="#join">Join</a>
+    </nav>
+
+    <div class="nav__actions">
+      <button class="icon-btn" id="searchToggle" type="button" aria-label="Search the drop">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.4"/><path d="m16 16 4.2 4.2"/></svg>
+      </button>
+      <button class="bag-btn" id="bagBtn" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 8.5h13l-1 11.5h-11z"/><path d="M9 9V7a3 3 0 0 1 6 0v2"/></svg>
+        <span class="bag-btn__label">Bag</span>
+        <span class="bag-btn__count" id="bagCount">0</span>
+      </button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true" inert>
+    <div class="mobile-menu__top">
+      <span class="eyebrow">VERO ATELIER / 2026</span>
+      <button class="icon-btn" id="menuClose" type="button" aria-label="Close menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <nav aria-label="Mobile">
+      <a href="#shop"><span>01</span> Shop the drop</a>
+      <a href="#atelier"><span>02</span> The atelier</a>
+      <a href="#archive"><span>03</span> The feed</a>
+      <a href="#join"><span>04</span> Join the list</a>
+    </nav>
+    <p class="mobile-menu__foot">Objects for the obsessed. Made in India.</p>
+  </div>
+
+  <main id="top">
+    <section class="hero" id="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <span class="blob blob--1"></span>
+        <span class="blob blob--2"></span>
+        <span class="blob blob--3"></span>
+        <span class="hero__grid"></span>
+        <span class="hero__ring"></span>
+      </div>
+
+      <div class="hero__floats" aria-hidden="true">
+        <div class="float float--monster" data-parallax="0.035">
+          <div class="orb">
+            <span class="orb__shine"></span>
+            <img src="assets/products/monster.jpg" alt="">
+          </div>
+          <span class="float__tag">Monster charm <b>₹150</b></span>
+        </div>
+        <div class="float float--ear" data-parallax="-0.045">
+          <div class="orb orb--lg">
+            <span class="orb__shine"></span>
+            <img src="assets/products/earphones.jpg" alt="">
+          </div>
+          <span class="float__tag">Chrome earphones <b>₹999</b></span>
+        </div>
+        <div class="float float--heart" data-parallax="0.05">
+          <div class="orb orb--sm">
+            <span class="orb__shine"></span>
+            <img src="assets/products/pink-cross.jpg" alt="">
+          </div>
+          <span class="float__tag">Pink cross <b>₹300</b></span>
+        </div>
+      </div>
+
+      <div class="hero__content">
+        <p class="eyebrow reveal"><span class="dot"></span> Drop 001 — live now</p>
+        <h1 class="hero__title">
+          <span class="reveal" style="--d:.05s">Carry the</span>
+          <span class="hero__title-em reveal" style="--d:.15s">attitude<i>.</i></span>
+        </h1>
+        <p class="hero__sub reveal" style="--d:.28s">Hand-finished little hardware for your bag, your chain, your<br class="br-desk"> main character era. Small batch. Big noise.</p>
+        <div class="hero__cta reveal" style="--d:.35s">
+          <a class="btn btn--acid" href="#shop" data-magnet>
+            <span>Shop the drop</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="#atelier">Inside the atelier</a>
+        </div>
+        <div class="hero__meta reveal" style="--d:.44s">
+          <div><b>11</b><span>objects in drop 001</span></div>
+          <div><b>₹150</b><span>starting price</span></div>
+          <div><b>Pan-India</b><span>free shipping over ₹999</span></div>
+        </div>
+      </div>
+
+      <div class="hero__footer">
+        <a class="scroll-cue" href="#shop">
+          <span class="scroll-cue__line"><i></i></span>
+          Scroll to obsess
+        </a>
+        <span class="hero__side">EST. 2026 / INDIA — 28.6139° N, 77.2090° E</span>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>Hand-finished <i>✦</i> Limited runs <i>✦</i> Chrome everything <i>✦</i> Ships across India <i>✦</i> Free shipping over ₹999 <i>✦</i> Objects for the obsessed <i>✦</i></span>
+        <span>Hand-finished <i>✦</i> Limited runs <i>✦</i> Chrome everything <i>✦</i> Ships across India <i>✦</i> Free shipping over ₹999 <i>✦</i> Objects for the obsessed <i>✦</i></span>
+      </div>
+    </div>
+
+    <section class="section shop" id="shop">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow reveal"><span class="dot"></span> The drop / 001</p>
+          <h2 class="section-title reveal">Objects of <em>obsession</em></h2>
+        </div>
+        <p class="section-lede reveal">Eleven small things with too much personality. Wear one. Stack three. Keep the rest guessing.</p>
+      </div>
+
+      <div class="shop__toolbar reveal">
+        <div class="chips" id="filterChips" role="group" aria-label="Filter products">
+          <button class="chip is-active" type="button" data-filter="all" aria-pressed="true">All <span>11</span></button>
+          <button class="chip" type="button" data-filter="keychains" aria-pressed="false">Keychains <span>4</span></button>
+          <button class="chip" type="button" data-filter="pendants" aria-pressed="false">Pendants <span>5</span></button>
+          <button class="chip" type="button" data-filter="tech" aria-pressed="false">Tech <span>1</span></button>
+          <button class="chip" type="button" data-filter="wallets" aria-pressed="false">Wallets <span>1</span></button>
+        </div>
+        <div class="shop__tools">
+          <label class="search" for="searchInput">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.4"/><path d="m16 16 4.2 4.2"/></svg>
+            <input id="searchInput" type="search" placeholder="Search the drop" autocomplete="off">
+            <kbd>/</kbd>
+          </label>
+          <span class="shop__count" id="productCount">11 objects</span>
+        </div>
+      </div>
+
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+
+      <div class="shop__empty" id="shopEmpty" hidden>
+        <span class="shop__empty-orb"><i></i></span>
+        <h3>Nothing here. Yet.</h3>
+        <p>Try another word, or reset the drop.</p>
+        <button class="btn btn--ghost" type="button" id="resetFilters">Reset filters</button>
+      </div>
+
+      <div class="shop__footnote reveal">
+        <span>✦</span>
+        <p>Every piece is finished by hand. Tiny marks, tiny differences, zero two-of-a-kind energy.</p>
+        <a href="#join">Get restock alerts <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </section>
+
+    <section class="atelier section" id="atelier">
+      <div class="atelier__glow" aria-hidden="true"></div>
+      <div class="atelier__grid">
+        <div class="atelier__copy">
+          <p class="eyebrow reveal"><span class="dot"></span> The atelier</p>
+          <h2 class="section-title reveal">Not accessories.<br><em>Little pieces<br>of identity.</em></h2>
+          <p class="atelier__lede reveal">Vero Atelier started with a simple theory: the smallest thing you carry should say the most about you. So we make glossy, tactile, slightly unhinged objects — finished by hand, made to be noticed, built to survive your bag.</p>
+          <div class="atelier__points reveal">
+            <div><span>01</span><p><b>Small batch, always.</b> Pieces drop in runs of 30. When they're gone, they're gone.</p></div>
+            <div><span>02</span><p><b>Chrome with a point of view.</b> Mirror finishes, gothic hardware, colour where it counts.</p></div>
+            <div><span>03</span><p><b>Made to be worn.</b> Lightweight hardware, secure clasps, no precious-baby energy.</p></div>
+          </div>
+        </div>
+
+        <div class="atelier__visual reveal">
+          <div class="orb-stage">
+            <span class="orb-stage__ring orb-stage__ring--1"></span>
+            <span class="orb-stage__ring orb-stage__ring--2"></span>
+            <div class="orb-stage__sphere">
+              <span class="orb-stage__gloss"></span>
+              <span class="orb-stage__reflection"></span>
+            </div>
+            <img class="orb-stage__product" src="assets/products/earphones.jpg" alt="Chrome earphones, mirror finish" loading="lazy">
+            <span class="orb-stage__badge">EST.<br>2026</span>
+            <span class="orb-stage__label orb-stage__label--a">MIRROR FINISH</span>
+            <span class="orb-stage__label orb-stage__label--b">HAND-FINISHED</span>
+          </div>
+          <div class="atelier__stats">
+            <div><b>30</b><span>pieces per run</span></div>
+            <div><b>100%</b><span>hand-finished</span></div>
+            <div><b>0</b><span>restocks promised</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="manifesto" aria-hidden="true">
+      <div class="manifesto__track">
+        <span>WEAR IT <i>✦</i> STACK IT <i>✦</i> KEEP IT <i>✦</i> WEAR IT <i>✦</i> STACK IT <i>✦</i> KEEP IT <i>✦</i></span>
+        <span>WEAR IT <i>✦</i> STACK IT <i>✦</i> KEEP IT <i>✦</i> WEAR IT <i>✦</i> STACK IT <i>✦</i> KEEP IT <i>✦</i></span>
+      </div>
+    </div>
+
+    <section class="section archive" id="archive">
+      <div class="section-head section-head--archive">
+        <div>
+          <p class="eyebrow reveal"><span class="dot"></span> Campaign / as seen on IG</p>
+          <h2 class="section-title reveal">The <em>feed</em></h2>
+        </div>
+        <p class="section-lede reveal">Campaign 001, straight from the grid. Shot on a phone, obsessed over for weeks. Drag through the feed.</p>
+      </div>
+
+      <div class="archive__rail" id="archiveRail" tabindex="0" role="region" aria-label="Campaign feed">
+        <figure class="phone-card">
+          <div class="phone">
+            <span class="phone__island"></span>
+            <img src="assets/photos/grid.jpg" alt="Vero Atelier Instagram product grid" loading="lazy">
+            <span class="phone__gloss"></span>
+          </div>
+          <figcaption><span>01 / Products</span><b>The full drop</b></figcaption>
+        </figure>
+        <figure class="phone-card">
+          <div class="phone">
+            <span class="phone__island"></span>
+            <img src="assets/photos/monster.jpg" alt="Vero Atelier Monster bag charm campaign post" loading="lazy">
+            <span class="phone__gloss"></span>
+          </div>
+          <figcaption><span>02 / Monster</span><b>Bag charm energy</b></figcaption>
+        </figure>
+        <figure class="phone-card">
+          <div class="phone">
+            <span class="phone__island"></span>
+            <img src="assets/photos/pink-cross.jpg" alt="Vero Atelier pink gothic cross charm campaign post" loading="lazy">
+            <span class="phone__gloss"></span>
+          </div>
+          <figcaption><span>03 / Pink cross</span><b>Devotion, but glossy</b></figcaption>
+        </figure>
+        <figure class="phone-card">
+          <div class="phone">
+            <span class="phone__island"></span>
+            <img src="assets/photos/earphones.jpg" alt="Vero Atelier chrome earphones campaign post" loading="lazy">
+            <span class="phone__gloss"></span>
+          </div>
+          <figcaption><span>04 / Chrome earphones</span><b>Listen different</b></figcaption>
+        </figure>
+        <figure class="phone-card">
+          <div class="phone">
+            <span class="phone__island"></span>
+            <img src="assets/photos/wallet.jpg" alt="Vero Atelier metal wallet campaign post" loading="lazy">
+            <span class="phone__gloss"></span>
+          </div>
+          <figcaption><span>05 / Metal wallet</span><b>Carry the attitude</b></figcaption>
+        </figure>
+      </div>
+
+      <div class="archive__foot reveal">
+        <a href="https://instagram.com/vero_atelier" target="_blank" rel="noopener">@vero_atelier <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+        <span>Drag / scroll the feed <i>⟶</i></span>
+      </div>
+    </section>
+
+    <section class="join section" id="join">
+      <div class="join__orb" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </div>
+      <p class="eyebrow reveal"><span class="dot"></span> The list</p>
+      <h2 class="join__title reveal">Join the <em>cult</em><br>of small things.</h2>
+      <p class="join__lede reveal">First dibs on drops, restocks and the occasional 2am thought. No spam. Just the good noise.</p>
+      <form class="join__form reveal" id="joinForm" novalidate>
+        <label class="sr-only" for="joinEmail">Email address</label>
+        <input id="joinEmail" type="email" name="email" placeholder="your@email.com" required>
+        <button class="btn btn--acid" type="submit"><span>I'm in</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></button>
+      </form>
+      <p class="join__note reveal">By joining you agree to get occasional emails. Unsubscribe anytime.</p>
+      <div class="join__bubbles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__top">
+      <a class="footer__brand" href="#top">VERO<span>ATELIER</span></a>
+      <div class="footer__cols">
+        <div>
+          <p class="footer__head">Shop</p>
+          <a href="#shop">The drop 001</a>
+          <a href="#shop">Keychains</a>
+          <a href="#shop">Pendants</a>
+          <a href="#shop">Tech &amp; wallets</a>
+        </div>
+        <div>
+          <p class="footer__head">Help</p>
+          <a href="#join">Shipping</a>
+          <a href="#join">Returns</a>
+          <a href="#join">Care guide</a>
+          <a href="mailto:hello@veroatelier.com">Contact</a>
+        </div>
+        <div>
+          <p class="footer__head">Social</p>
+          <a href="https://instagram.com/vero_atelier" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://pinterest.com" target="_blank" rel="noopener">Pinterest</a>
+          <a href="#join">Newsletter</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span id="year">2026</span> Vero Atelier. Made in India.</span>
+      <span>Objects for the obsessed.</span>
+      <span class="footer__legal"><a href="#top">Terms</a><a href="#top">Privacy</a></span>
+    </div>
+    <div class="footer__word" aria-hidden="true">VERO ATELIER</div>
+  </footer>
+
+  <!-- Product modal -->
+  <div class="modal" id="productModal" aria-hidden="true" inert>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal__close" type="button" data-close-modal aria-label="Close product">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+      </button>
+      <div class="modal__art">
+        <span class="modal__art-bubble"></span>
+        <img id="modalImg" src="assets/products/monster.jpg" alt="">
+        <span class="modal__art-tag" id="modalTag">CULT FAVE</span>
+      </div>
+      <div class="modal__body">
+        <p class="eyebrow" id="modalCat">KEYCHAIN</p>
+        <h2 id="modalTitle">Monster bag charm</h2>
+        <p class="modal__price" id="modalPrice">₹150</p>
+        <p class="modal__desc" id="modalDesc"></p>
+        <ul class="modal__specs" id="modalSpecs"></ul>
+        <div class="modal__buy">
+          <div class="qty" aria-label="Quantity">
+            <button type="button" id="qtyMinus" aria-label="Decrease quantity">−</button>
+            <span id="qtyValue">1</span>
+            <button type="button" id="qtyPlus" aria-label="Increase quantity">+</button>
+          </div>
+          <button class="btn btn--acid modal__add" type="button" id="modalAdd">
+            <span>Add to bag</span><b id="modalAddPrice">₹150</b>
+          </button>
+        </div>
+        <p class="modal__note"><span>✦</span> Hand-finished. Dispatches in 2–3 days. Free shipping over ₹999.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cart drawer -->
+  <div class="drawer" id="cartDrawer" aria-hidden="true" inert>
+    <div class="drawer__backdrop" data-close-cart></div>
+    <aside class="drawer__panel" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+      <header class="drawer__head">
+        <div>
+          <p class="eyebrow">Your bag</p>
+          <h2 id="cartTitle">Bag <span id="cartTitleCount">(0)</span></h2>
+        </div>
+        <button class="icon-btn" type="button" data-close-cart aria-label="Close bag">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+        </button>
+      </header>
+      <div class="drawer__ship">
+        <div class="drawer__ship-row"><span id="shipNote">You're ₹999 away from free shipping</span><b id="shipProgressLabel">₹0 / ₹999</b></div>
+        <div class="drawer__ship-bar"><i id="shipProgress"></i></div>
+      </div>
+      <div class="drawer__items" id="cartItems"></div>
+      <div class="drawer__empty" id="cartEmpty">
+        <span class="drawer__empty-orb"><i></i></span>
+        <h3>Your bag is empty.</h3>
+        <p>That's a lot of attitude unclaimed.</p>
+        <a class="btn btn--ghost" href="#shop" data-close-cart>Shop the drop</a>
+      </div>
+      <footer class="drawer__foot">
+        <div class="drawer__subtotal"><span>Subtotal</span><b id="cartSubtotal">₹0</b></div>
+        <p class="drawer__micro">Taxes included. Shipping calculated at checkout.</p>
+        <button class="btn btn--acid drawer__checkout" type="button" id="checkoutBtn"><span>Checkout</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></button>
+        <p class="drawer__secure">Demo store — checkout isn't connected yet.</p>
+      </footer>
+    </aside>
+  </div>
+
+  <div class="toasts" id="toasts" aria-live="polite" aria-atomic="false"></div>
+
+  <script>
+    // Fill the year before app.js loads (harmless if it fails).
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

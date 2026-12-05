@@ -1,0 +1,22 @@
+﻿{
+  "visual_route": "Local procedural 2D motion-comic fallback; Roblox Studio MCP was not connected and hosted video generation was unavailable because account balance is empty.",
+  "audio": {
+    "voiceover": "Microsoft David Desktop via Windows System.Speech, sped to fit the short",
+    "music": "None; the climax uses a deliberate silence beat"
+  },
+  "assets": [
+    {"name":"Party Town","type":"environment","source":"Procedurally drawn town-square scene in render_short.py"},
+    {"name":"Milo","type":"character","source":"Procedurally drawn block character, teal hoodie"},
+    {"name":"Mayor Vex","type":"character","source":"Procedurally drawn block character, gold jacket and purple sash"},
+    {"name":"Partygoers","type":"characters","source":"Procedurally drawn dancing block crowd with countdowns"},
+    {"name":"Speaker, cable, countdowns, lights","type":"props","source":"Procedurally drawn and animated"}
+  ],
+  "delivery": {
+    "video": "last-song-party-town.mp4",
+    "resolution": "540x960 (9:16)",
+    "duration_seconds": 51.99,
+    "frame_rate": "12 fps",
+    "video_codec": "H.264",
+    "audio_codec": "AAC"
+  }
+}
